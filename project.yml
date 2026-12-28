@@ -1,0 +1,26 @@
+name: DuetCast
+options:
+  deploymentTarget:
+    macOS: "14.4"
+targets:
+  DuetCast:
+    type: application
+    platform: macOS
+    sources: [Sources, Artwork/DuetCast.icns]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.denis.DuetCast
+        DEVELOPMENT_TEAM: D53PZCN22U
+        SWIFT_VERSION: "5.0"
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: DuetCast.entitlements
+    info:
+      path: Info.plist
+      properties:
+        CFBundleShortVersionString: "1.2.2"
+        CFBundleVersion: "6"
+        CFBundleIconFile: DuetCast.icns
+        NSAppleEventsUsageDescription: Let both paired Macs control playback in your music app.
+        NSAudioCaptureUsageDescription: Share the selected app’s sound with your paired Mac.
+        NSLocalNetworkUsageDescription: Find your other Mac and send audio over the local network.
+        NSBonjourServices: [_duetcast-v3._tcp, _duetcast-v3._udp]

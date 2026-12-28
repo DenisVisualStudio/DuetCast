@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIconFile</key>
+	<string>DuetCast.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2.2</string>
+	<key>CFBundleVersion</key>
+	<string>6</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Let both paired Macs control playback in your music app.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Share the selected app’s sound with your paired Mac.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_duetcast-v3._tcp</string>
+		<string>_duetcast-v3._udp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Find your other Mac and send audio over the local network.</string>
+</dict>
+</plist>
